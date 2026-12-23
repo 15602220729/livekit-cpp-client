@@ -382,7 +382,7 @@ jobs:
       - name: Start livekit-server
         if: matrix.e2e-testing && (inputs.integration_repeat > 0 || inputs.run_stress_tests)
         id: livekit_server
-        uses: livekit/dev-server-action@5d4d5337a875e2d1afd37bed03c601d159dab002 # v1.1.1
+        uses: livekit/dev-server-action@4db7c8a7a98cc5d600f65652bf1a45bbeb6440b2 # v1.1.2
         with:
           github-token: ${{ github.token }}
           version: v1.13.3
@@ -617,7 +617,7 @@ jobs:
       - name: Start livekit-server
         if: inputs.integration_repeat > 0
         id: livekit_server
-        uses: livekit/dev-server-action@5d4d5337a875e2d1afd37bed03c601d159dab002 # v1.1.1
+        uses: livekit/dev-server-action@4db7c8a7a98cc5d600f65652bf1a45bbeb6440b2 # v1.1.2
         with:
           github-token: ${{ github.token }}
           version: v1.13.3
